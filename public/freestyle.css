@@ -1,0 +1,368 @@
+.hero.freestyle {
+  background: #e2f3e8 url('/lake.png') right 49% / auto 120% no-repeat;
+  min-height: clamp(345px, 31vw, 400px);
+  padding: 42px 5.4%;
+}
+.hero.freestyle::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #e2f3e8 0%, #e2f3e8 27%, #e2f3e889 44%, transparent 61%);
+}
+.freestyle h1 {
+  color: #113d30;
+  font:
+    normal clamp(62px, 6vw, 86px)/1 Georgia,
+    'Times New Roman',
+    serif;
+  letter-spacing: -3px;
+  margin: 22px 0 14px;
+}
+.freestyle p {
+  color: #3f6457;
+  font-size: 16px;
+  text-wrap: balance;
+}
+.freestyle .actions {
+  margin: 29px 0 17px;
+}
+.freestyle .mode {
+  background: #f5fff9b8;
+}
+.freestyle .mode:hover {
+  background: white;
+}
+.freestyle .mode span {
+  max-width: 15em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.freePrivacy {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #4a695c;
+}
+.freeGoals {
+  margin-top: 35px;
+}
+.goalHead,
+.backIn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.goalHead h2 {
+  font-size: 23px;
+  letter-spacing: -0.6px;
+}
+.goalHead p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.goalCards {
+  display: grid;
+  gap: 18px;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  margin: 19px 0 25px;
+}
+.goalCards article {
+  padding: 23px 25px 26px;
+}
+.goalCards h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+}
+.goalCards h3 span {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  color: #1a6b54;
+  background: #e3f3e9;
+  border-radius: 12px;
+}
+.goalCards article:nth-child(2) span {
+  color: #966022;
+  background: #fff1d8;
+}
+.goalCards article:nth-child(3) span {
+  color: #506992;
+  background: #e8effa;
+}
+.goalCards p {
+  font-size: 14px;
+  margin: 15px 0;
+  color: #546560;
+  line-height: 1.7;
+}
+.goalCards div {
+  font:
+    19px/1.4 Georgia,
+    'Times New Roman',
+    serif;
+  color: #244337;
+  text-wrap: pretty;
+}
+.backIn {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.backIn button + button {
+  margin-left: auto;
+}
+.goalPicker {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 22px;
+}
+.goalPicker label {
+  display: flex;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  align-items: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: #52685d;
+}
+.goalPicker label:has(input:checked) {
+  background: var(--pale);
+  border-color: #9bc2a7;
+}
+.goalPicker input {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  accent-color: var(--green);
+}
+.goalPicker b {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+#topicText {
+  padding: 12px;
+  border: 1px solid #dbe3de;
+  border-radius: 10px;
+  width: 100%;
+  font: inherit;
+  font-weight: 400;
+  color: var(--ink);
+}
+.free-call .sessionIntro {
+  padding: 40px 0 20px;
+}
+.free-call .orb {
+  width: 86px;
+  height: 86px;
+  margin-bottom: 28px;
+  background:
+    radial-gradient(ellipse at 29% 18%, #97dec6, transparent 52%),
+    radial-gradient(ellipse at 85% 85%, #1a5f54, transparent 63%), #329c77;
+  box-shadow:
+    0 0 0 8px #d4eee2,
+    0 0 0 17px #eaf7ee;
+  transform: scale(calc(1 + 0.16 * var(--power, 0)));
+  transition: transform 100ms ease;
+}
+.free-call #lines {
+  height: clamp(130px, 32dvh, 340px);
+  scrollbar-width: thin;
+}
+.free-call:has(#lines[hidden]) .sessionIntro {
+  padding: 100px 0 75px;
+}
+.free-call .sessionFoot {
+  position: sticky;
+  bottom: 0;
+}
+.free-call .stopBtn {
+  min-height: 44px;
+  border-radius: 30px;
+}
+.free-call .helpBox {
+  margin-bottom: 0;
+}
+#notice {
+  pointer-events: none;
+}
+.review h2,
+.history b {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1100px) and (min-width: 791px) {
+  nav {
+    gap: 20px;
+  }
+  .goalCards {
+    gap: 12px;
+  }
+  .goalCards article {
+    padding: 21px 17px;
+  }
+}
+@media (max-width: 960px) {
+  .hero.freestyle {
+    background-size: auto 100%;
+    padding: 34px 4.5%;
+  }
+  .hero.freestyle:before {
+    background: linear-gradient(91deg, #e2f3e8 8%, #e2f3e8df 40%, transparent 71%);
+  }
+  .freestyle p {
+    max-width: 23em;
+  }
+  .freePrivacy {
+    background: #eff9f0aa;
+    padding: 5px 8px;
+    border-radius: 8px;
+    width: fit-content;
+  }
+  .freestyle .mode span {
+    max-width: 10em;
+  }
+}
+@media (max-width: 790px) {
+  .hero.freestyle {
+    background-size: cover;
+    background-position: 70% center;
+  }
+  .goalCards {
+    grid-auto-flow: row;
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .goalCards article {
+    padding: 19px 21px;
+  }
+  .goalCards p {
+    margin: 10px 0;
+  }
+  .goalHead p {
+    font-size: 13px;
+    max-width: 28em;
+  }
+  .goalHead h2 {
+    font-size: 21px;
+  }
+  .goalHead .outline {
+    padding: 9px 12px;
+  }
+  .freestyle p {
+    max-width: 16em;
+  }
+  .free-call .sessionFoot {
+    padding: 14px 8px;
+    gap: 8px;
+  }
+}
+@media (max-width: 550px) {
+  nav button .ico {
+    display: none;
+  }
+  nav {
+    justify-content: space-between;
+  }
+  nav button {
+    font-size: 13px;
+    gap: 2px;
+  }
+  .counter {
+    font-size: 10px;
+    padding: 2px 4px;
+  }
+  .hero.freestyle {
+    padding: 24px 21px;
+    min-height: 329px;
+    background-size: auto 88%;
+    background-position: 78% bottom;
+  }
+  .hero.freestyle:before {
+    background:
+      linear-gradient(180deg, #e2f3e8 12%, transparent 51%),
+      linear-gradient(93deg, #e2f3e8 2%, #e2f3e8cc 32%, transparent 77%);
+  }
+  .freestyle h1 {
+    font-size: 52px;
+    letter-spacing: -2px;
+    margin: 17px 0 10px;
+  }
+  .freestyle p {
+    font-size: 14px;
+    max-width: 14em;
+    text-wrap: pretty;
+  }
+  .freestyle .actions {
+    margin: 19px 0 15px;
+  }
+  .freestyle .mode span {
+    max-width: 12em;
+  }
+  .freePrivacy {
+    font-size: 10px;
+    padding: 4px 6px;
+    color: #254939;
+    background: #f5fcf0dc;
+  }
+  .freeGoals {
+    margin-top: 25px;
+  }
+  .goalHead .outline {
+    font-size: 13px;
+    padding: 7px 11px;
+    gap: 6px;
+    min-height: 36px;
+  }
+  .free-call .sessionFoot {
+    gap: 6px;
+  }
+  .free-call .sessionFoot .outline,
+  .free-call .sessionFoot .stopBtn {
+    padding: 9px 11px;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .free-call .sessionFoot .iconb {
+    padding: 6px;
+    min-width: 34px;
+  }
+  .free-call .sessionFoot button[data-act='revisit'] .ico {
+    display: none;
+  }
+  .free-call .sessionIntro {
+    padding: 28px 0 13px;
+  }
+  .free-call .orb {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 23px;
+  }
+  .free-call .turn {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .free-call .orb {
+    transform: none;
+  }
+}
+
+.goalCards small {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--green);
+}
+.goalCards div {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,74 @@
+{
+  "venue-choice": [
+    {
+      "time": "00:22",
+      "original": "I think I prefer outside because more people can see us.",
+      "point": "想表达初步倾向时用 leaning toward。想突出院子的优势，就把路人停下来的动作说出来。",
+      "casual": "I'd go with the courtyard. People can see us from the street.",
+      "clear": "I'm leaning toward the courtyard because it's easier to spot from the sidewalk.",
+      "warm": "I'd love to see people wander in on their way to get coffee."
+    },
+    {
+      "time": "02:09",
+      "original": "Do you think this place for the table is okay?",
+      "point": "把「可以吗」换成一个能检查的小细节，比如婴儿车能否通过。",
+      "casual": "Think we can fit a table here?",
+      "clear": "Would a stroller still fit through the gate if we put the table here?",
+      "warm": "Could you stand by the gate and help me picture how this would work?"
+    }
+  ],
+  "rainy-plan": [
+    {
+      "time": "03:08",
+      "original": "I will ask them if we can use that room when it rains.",
+      "point": "用 hold the room 表示给我们预留房间。用 just in case 交代这是预案。",
+      "casual": "I'll ask if they can hold the room for us, just in case.",
+      "clear": "I'll check with the front desk today about reserving the room for Saturday.",
+      "warm": "I'll take care of the backup room so we can stop worrying about the rain."
+    },
+    {
+      "time": "05:07",
+      "original": "We should tell everybody we changed the place.",
+      "point": "把通知对象和渠道说具体。发群消息用 post an update，临时提醒朋友可以用 give them a heads-up。",
+      "casual": "Let's give everyone a heads-up if we move inside.",
+      "clear": "If we move indoors, I'll post an update and put a sign on the gate.",
+      "warm": "Let's make sure even the folks who missed the message can find us."
+    }
+  ],
+  "volunteer-shifts": [
+    {
+      "time": "05:52",
+      "original": "Can you help me for the first one hour?",
+      "point": "说第一小时可以用 the first hour。说排班时，用 take the first shift 更自然。",
+      "casual": "Can you take the first shift?",
+      "clear": "Could you cover the welcome table from ten to eleven?",
+      "warm": "It'd be a big help if you could welcome people for the first hour."
+    },
+    {
+      "time": "07:03",
+      "original": "You can decide by yourself if they can take a book.",
+      "point": "by yourself 容易让人听成要独自处理。用 your call 表达信任，或直接说明可用的资源。",
+      "casual": "It's your call. I trust you.",
+      "clear": "You can offer first-time visitors a book from the free pile.",
+      "warm": "You know how to make people feel welcome. Go with what feels right."
+    }
+  ],
+  "event-wrap": [
+    {
+      "time": "09:26",
+      "original": "How did you think of putting a card in the book?",
+      "point": "原句已经能表达好奇。想让对方讲故事，试试问是哪件事给了他灵感。",
+      "casual": "Where'd you get the idea for the cards?",
+      "clear": "What made you think of leaving a note for the next reader?",
+      "warm": "I love that idea. Did you ever find a note in a book yourself?"
+    },
+    {
+      "time": "10:45",
+      "original": "You ask about the books and I will prepare the cards.",
+      "point": "把直接分配任务换成商量。用 if you 或 how about 给搭档留出调整分工的余地。",
+      "casual": "How about you check on the books and I grab the cards?",
+      "clear": "Could you confirm what the reading nook accepts? I'll bring the blank cards.",
+      "warm": "If you're happy to talk to the reading nook, I'd love to handle the cards."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "venue-choice": {
+    "skill": "用一个小画面说服对方",
+    "task": "接住 Alex 注意到的一个路人，问清他看了什么，再把这个细节变成摆桌子的理由。",
+    "why": "说完「院子比较好」就停下，对方只能同意或反对。聊聊一个人为什么停下脚步，双方都有材料接着说。",
+    "fact": "院门朝向人行道。你们可以把两张折叠桌搬出来，前提是门口仍能让推婴儿车的人通过。",
+    "source": [],
+    "seed": "You and the organizer are planning a Saturday community book swap. A courtyard faces the sidewalk. The indoor room already has tables. You once saw someone stop to look at a cookbook outside the gate. Share that detail if it fits.",
+    "dialog": [
+      "A guy walking his dog stopped at the gate yesterday and stood there for a full minute.",
+      "A whole minute? What caught his eye?",
+      "A cookbook. There was a huge slice of lemon pie on the cover.",
+      "Now I want pie. Did he end up taking the book?",
+      "He did, and he came back later with two more cookbooks.",
+      "Then let's put a few books face out by the gate. Which ones would you pick?"
+    ],
+    "moves": [
+      "重复让你意外的时长，问他为什么停下。",
+      "顺口说自己的反应，追问故事的结果。",
+      "把故事里的细节变成提议，邀请对方一起选。"
+    ],
+    "fork": "如果对方只说「我也记不清了」，把问题换成对方本人的喜好。",
+    "extra": "What kind of book would make you stop on your way home?"
+  },
+  "rainy-plan": {
+    "skill": "从一场小意外聊到预案",
+    "task": "听完 Alex 的淋雨经历，先追问当时怎么应对，再说说如果换成这次活动，你会优先做什么。",
+    "why": "直接把应急安排一口气说完，容易错过对方经历里的线索。多问一句，能发现「找不到入口」这样的实际麻烦。",
+    "fact": "换书会上午十点开始。你负责询问能否预留活动室。即使发出群消息，也可能有人只看过原来的海报。",
+    "source": [],
+    "seed": "The courtyard is the first choice for a Saturday book swap opening at ten. Showers are possible and the indoor room needs to be confirmed. Recall a rainy neighborhood market where nobody could find the new entrance.",
+    "dialog": [
+      "I once spent twenty minutes in the rain looking for a market that had moved indoors.",
+      "Oh no. How did you finally find it?",
+      "I followed someone carrying a giant tray of cinnamon rolls.",
+      "That's a pretty good clue. Was there a sign anywhere?",
+      "There was one tiny note on the back of the door.",
+      "Let's put our sign right on the gate, then. Could you try reading it from across the street?"
+    ],
+    "moves": [
+      "先回应对方的狼狈，再问事情最后怎么解决。",
+      "顺着肉桂卷这个画面打趣，再问指示牌。",
+      "把教训用到这次活动，请对方帮忙验证。"
+    ],
+    "fork": "如果对方建议只发消息，用一个具体人物说明你在担心什么。",
+    "extra": "My neighbor saw the poster, but she's not in the group chat. How would she find us?"
+  },
+  "volunteer-shifts": {
+    "skill": "把决定权交出去",
+    "task": "问清 Alex 上次值班时最难处理的一件事。给出一条简单原则，留一件小事让 Alex 自己定。",
+    "why": "只说「有事找我」会让搭档事事等你确认。用一个例子划清分工，再问问对方是否觉得顺手。",
+    "fact": "Alex 从十点值班到十一点。你在旁边整理书桌。迎宾台有一小摞可以免费送给新读者的书。",
+    "source": [],
+    "seed": "You are volunteering at the welcome table for the first hour of a two-hour book swap. You want to help newcomers but feel unsure about what you can decide alone. There is a small stack of free books.",
+    "dialog": [
+      "Last time I helped out, a kid turned up with a single comic and looked really nervous.",
+      "What was he worried about?",
+      "He thought comics didn't count as books.",
+      "Oh, I would've brought comics too. What did you tell him?",
+      "I went looking for the organizer. By the time I got back, he'd gone.",
+      "Let's count comics this time. You can make that call on the spot. How does that sound?"
+    ],
+    "moves": [
+      "先问孩子的顾虑，给 Alex 空间解释。",
+      "说一个自己的小偏好，再问 Alex 当时的做法。",
+      "给出明确授权，确认搭档觉得可行。"
+    ],
+    "fork": "如果 Alex 还是有点犹豫，举出一个你愿意过来帮忙的场面。",
+    "extra": "If someone brings a whole box and there's a line, wave me over. I'll sort the books."
+  },
+  "event-wrap": {
+    "skill": "沿着一件小物聊下去",
+    "task": "围绕一本旧书里的手写便条，连续接两句话。最后邀请 Alex 在周五碰头时带来一条示范。",
+    "why": "短短一句「好主意」容易让故事停住。问一句便条上写了什么，再分享自己的联想，收尾也能聊得轻松。",
+    "fact": "阅读角还没有确认可以接收哪些书。你和 Alex 考虑准备一些空白卡片，读者可以自愿为下一位读者留句话。",
+    "source": [],
+    "seed": "You are wrapping up a book swap planning chat. A nearby reading nook may accept leftovers, but nobody has confirmed its policy. You once found a note in a secondhand novel and would like to offer blank cards at the swap.",
+    "dialog": [
+      "I still have a note I found in a used novel years ago.",
+      "You kept it all this time? What did it say?",
+      "It said, 'Don't start the last chapter if you have to be up early.'",
+      "That's brilliant. Did you take the advice?",
+      "Of course not. I was up till two.",
+      "I'd love a card like that in every book. Could you bring yours on Friday to show us?"
+    ],
+    "moves": [
+      "抓住「一直留着」这个细节，问字条内容。",
+      "跟着故事轻轻开个玩笑，问对方听劝了吗。",
+      "把喜欢的地方说出来，顺势约定下一步。"
+    ],
+    "fork": "如果 Alex 想不起原话，可以请对方现场想一句新的。",
+    "extra": "If you were leaving a note for the next reader, what would you write?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "encore-english",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node server.mjs --demo",
+    "check:pack": "node server.mjs --check",
+    "test": "node --test"
+  },
+  "description": "Practice real conversations with live voice, asynchronous coaching and local recordings.",
+  "license": "MIT"
+}

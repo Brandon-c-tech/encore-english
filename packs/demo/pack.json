@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "book-swap",
+  "title": "周末换书会筹备会",
+  "date": "虚构示例",
+  "partner": "Alex",
+  "role": "a volunteer helping organize a community book swap",
+  "learnerRole": "the event organizer",
+  "learnerLabel": "活动组织者",
+  "partnerLabel": "志愿者搭档",
+  "avatar": "ME",
+  "background": "Two neighbors are organizing a small, friendly weekend book swap. Discuss practical choices and invite people to share their own experiences. The event is fictional.",
+  "redactions": [
+    "Alex"
+  ],
+  "topicFocus": {
+    "venue-choice": "stance",
+    "rainy-plan": "priority",
+    "volunteer-shifts": "trust",
+    "event-wrap": "followup"
+  },
+  "units": [
+    "选定场地，留好后手",
+    "分配任务，约好下一步"
+  ],
+  "sources": {},
+  "credits": "这是一场虚构的社区活动筹备会。示例原句、时间点和对话均为练习创作，语音由模型合成。"
+}

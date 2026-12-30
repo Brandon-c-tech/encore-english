@@ -1,0 +1,210 @@
+[
+  {
+    "id": "venue-choice",
+    "title": "换书会摆在哪儿",
+    "en": "Picking a spot for the book swap",
+    "start": "00:00",
+    "end": "02:40",
+    "context": "周六上午十点，社区要办一场二手书交换会。你负责筹备，志愿者 Alex 和你一起看场地。院子临街，路人容易看见。活动室里有桌椅，布置起来省力。",
+    "goal": "说出你更倾向的场地，承认另一处的好处，再用一个问题听听 Alex 的看法。",
+    "beats": [
+      "先说更喜欢哪一处",
+      "从抱着书来的读者角度想一想",
+      "请 Alex 提出一处顾虑"
+    ],
+    "anchors": [
+      {
+        "zh": "我比较倾向于",
+        "en": "I'm leaning toward",
+        "example": "I'm leaning toward the courtyard for Saturday."
+      },
+      {
+        "zh": "顺路进来看看",
+        "en": "drop in",
+        "example": "People walking by might drop in for a few minutes."
+      },
+      {
+        "zh": "对你来说最重要的是",
+        "en": "what matters most to you",
+        "example": "What matters most to you when you pick a spot?"
+      }
+    ],
+    "quote": "The room is also good.",
+    "quoteTime": "01:18",
+    "rewrite": "The room does have one big advantage. The tables are already there.",
+    "turns": [
+      {
+        "question": "So, are you picturing the book swap inside or out in the courtyard?",
+        "hint": "先说倾向，再描述一个路过的人可能会怎么做。",
+        "answer": "I'm leaning toward the courtyard. Someone out walking the dog might spot a book and come over."
+      },
+      {
+        "question": "The room would be easier to set up, though. Would you miss having those tables?",
+        "hint": "承认布置会省力，再说要搬的东西其实有多少。",
+        "answer": "I would. But if we only need two tables, I think we can manage."
+      },
+      {
+        "question": "Where would you put the first table if we go outside?",
+        "hint": "设想读者手里抱着一摞书，说明怎么摆，再征求意见。",
+        "answer": "I'd put it just inside the gate so people can set their books down. Would that leave enough room to get through?"
+      }
+    ],
+    "challenge": "Mention that a parent with a stroller might have trouble getting past the first table. Invite a small change to the layout."
+  },
+  {
+    "id": "rainy-plan",
+    "title": "万一下雨怎么办",
+    "en": "Making the rain call",
+    "start": "02:40",
+    "end": "05:30",
+    "context": "你们决定先按在院子里办来准备。天气预报说周六可能有阵雨，活动室还空着。你和 Alex 要约好谁来确认场地、何时决定是否转到室内，以及怎样通知来换书的人。",
+    "goal": "把备选方案说成可执行的约定，交代触发条件、决定时间和第一件要做的事。",
+    "beats": [
+      "先确认活动室能否备用",
+      "约好周六早八点做决定",
+      "照顾没看消息的人"
+    ],
+    "anchors": [
+      {
+        "zh": "以防万一",
+        "en": "just in case",
+        "example": "I'll see if we can reserve the room just in case."
+      },
+      {
+        "zh": "做决定",
+        "en": "make the call",
+        "example": "Let's make the call by eight on Saturday morning."
+      },
+      {
+        "zh": "让大家知道",
+        "en": "get the word out",
+        "example": "What's the quickest way to get the word out?"
+      }
+    ],
+    "quote": "We can see the weather and decide later.",
+    "quoteTime": "04:05",
+    "rewrite": "Let's check the forecast at eight and decide then.",
+    "turns": [
+      {
+        "question": "What if it rains on Saturday? Those paperbacks won't last long outside.",
+        "hint": "先说你今天就能做的事，给室内场地留个位置。",
+        "answer": "I'll check with the front desk today and see if they can hold the room for us."
+      },
+      {
+        "question": "How late can we wait before we decide to move inside?",
+        "hint": "给出最晚时间，并解释为什么要留出两小时。",
+        "answer": "Let's make the call by eight. That gives us two hours to get the word out before we open."
+      },
+      {
+        "question": "What about people who don't see the message?",
+        "hint": "想象他们已经走到院门口。你会让他们看到什么？",
+        "answer": "I'll put a sign on the gate with an arrow pointing to the room. Could you check that it's easy to spot?"
+      }
+    ],
+    "challenge": "Suppose the forecast looks clear at eight but it starts raining after opening. Ask what should be moved first."
+  },
+  {
+    "id": "volunteer-shifts",
+    "title": "把迎宾台交给搭档",
+    "en": "Sharing the welcome shift",
+    "start": "05:30",
+    "end": "08:40",
+    "context": "周六早上十点开场，十二点结束。Alex 愿意接待第一批读者，但没有独自管过迎宾台。你还要整理书桌。有人可能没带书，也有人一次带来一整箱。",
+    "goal": "把一项具体任务交给 Alex，说明哪些事可以自己定、什么情况需要你帮忙。",
+    "beats": [
+      "确认第一班谁来接待",
+      "给新读者留一点灵活空间",
+      "讲明何时换班或求助"
+    ],
+    "anchors": [
+      {
+        "zh": "负责第一班",
+        "en": "take the first shift",
+        "example": "Could you take the first shift at the welcome table?"
+      },
+      {
+        "zh": "你看着办就好",
+        "en": "use your judgment",
+        "example": "You can use your judgment if someone forgets to bring a book."
+      },
+      {
+        "zh": "接替你",
+        "en": "take over for you",
+        "example": "I'll take over for you at eleven so you can browse."
+      }
+    ],
+    "quote": "If you have a problem, just tell me.",
+    "quoteTime": "07:34",
+    "rewrite": "If the line reaches the gate, wave me over and I'll open a second table.",
+    "turns": [
+      {
+        "question": "I can help at the welcome table. What time do you need me there?",
+        "hint": "先定到场时间，再说哪一小时由对方负责。",
+        "answer": "Could you get there at a quarter to ten? I'd love it if you could take the first shift, from ten to eleven."
+      },
+      {
+        "question": "What should I say if someone shows up without a book?",
+        "hint": "说清对方能自己决定什么，再给一个具体的欢迎方式。",
+        "answer": "Use your judgment. If it's their first time, feel free to offer them a book from the free pile."
+      },
+      {
+        "question": "And if a whole crowd shows up at once?",
+        "hint": "设一个容易看见的信号，然后告诉 Alex 你会做什么。",
+        "answer": "If the line gets as far as the gate, give me a wave. I'll come over and help check people in."
+      }
+    ],
+    "challenge": "Ask whether a box of books should be sorted right away if several readers are waiting. Invite the organizer to give you a rule of thumb."
+  },
+  {
+    "id": "event-wrap",
+    "title": "把收尾聊成下一次见面",
+    "en": "Wrapping up and staying in touch",
+    "start": "08:40",
+    "end": "11:30",
+    "context": "换书会中午结束。Alex 提议把剩下的书送给附近的阅读角，还想留一张手写卡，让书的新主人知道上一位读者喜欢它的原因。你们需要确认接收条件，再约一次碰头。",
+    "goal": "抓住 Alex 提到的一个细节，多问一句。用一句话确认分工，再约好下次联系。",
+    "beats": [
+      "问清阅读角愿意接收什么书",
+      "接着手写卡的话题聊一轮",
+      "确认下一步及联系时间"
+    ],
+    "anchors": [
+      {
+        "zh": "活动结束后剩下的",
+        "en": "left over",
+        "example": "What should we do with the books left over at noon?"
+      },
+      {
+        "zh": "是怎么想到的",
+        "en": "what gave you the idea",
+        "example": "What gave you the idea for the handwritten notes?"
+      },
+      {
+        "zh": "再碰一下进度",
+        "en": "check in",
+        "example": "Can we check in on Friday after lunch?"
+      }
+    ],
+    "quote": "Let's talk about it again.",
+    "quoteTime": "11:12",
+    "rewrite": "Can we check in on Friday after lunch to see what we still need?",
+    "turns": [
+      {
+        "question": "There's a little reading nook nearby. Maybe they'd like the leftover books?",
+        "hint": "接住建议，先问对方是否知道阅读角在收什么。",
+        "answer": "That could work. Do you know what kinds of books they're looking for?"
+      },
+      {
+        "question": "I was thinking we could tuck a handwritten note inside each book. Too much?",
+        "hint": "说你喜欢哪一点，再好奇一下这个想法从何而来。",
+        "answer": "I'd love to find a note like that. What gave you the idea?"
+      },
+      {
+        "question": "Before we go, what do you want me to sort out?",
+        "hint": "给两个人各安排一件事，然后约一个具体时间。",
+        "answer": "Could you ask the reading nook what they can take? I'll bring some blank cards. How about a quick call on Friday after lunch?"
+      }
+    ],
+    "challenge": "Mention that the reading nook might only have space for ten books. Ask how to handle the rest and agree on a time to check back."
+  }
+]
